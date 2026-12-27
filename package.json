@@ -12,7 +12,7 @@
     },
     "devDependencies": {
         "@cloudflare/workers-types": "4.20240925.0",
-        "wrangler": "3.80.0"
+        "wrangler": "3.114.17"
     },
     "carbonMetadata": {
         "initVersion": "0.1.1"
